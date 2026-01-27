@@ -13,8 +13,6 @@ parts:
     - file: etiquette
     - file: resources
     - file: intro
-    - file: notebooks
-    - file: markdown-notebooks
   - caption: Behavioral Methods
     chapters:
     - file: bev/bev_methods
