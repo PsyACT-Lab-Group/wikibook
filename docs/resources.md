@@ -5,6 +5,7 @@
 [RL tutorial](https://www.denoudenlab.org/resources-2) : A common modelling framework often used in the lab.
 
 [Computational neuroscience course](https://compneuro.neuromatch.io/tutorials/intro.html) : An excellent introductory course on computational neuroscience. Covers topics in mathematics, Python and various modelling approaches used in neuroscience.
+[Computational Foundations of Cognitive Neuroscience](https://gershmanlab.com/textbook.html): A textbook that provides an introduction to computational cognitive neuroscience.
 
 [Deep learning course](https://deeplearning.neuromatch.io/tutorials/intro.html) : For those interested in using deep learning methods in the lab.
 

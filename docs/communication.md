@@ -24,14 +24,15 @@ When in doubt, ask! All questions are welcome.
 
 #random — Casual, fun, or non-urgent messages
 
+#tech-tips — For everything technical you want to ask\share with the lab.
 
-  **Administrative**
+**Administrative**
   
 For any administrative questions - including study reimbursements, travel, or conference registration - please contact the lab manager for approval before making purchases. 
 
 Reimbursement forms should include clear documentation and be submitted promptly. Most forms needed can be found [here](resources.md)
   
-  **Meetings and Lab Space**
+**Meetings and Lab Space**
   
 Meetings with Noham or senior lab members can be booked through direct-message on Slack. 
 

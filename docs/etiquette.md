@@ -67,7 +67,7 @@ The experiment room is a shared space. As such, we expect the room to remain cle
 
 ## Participant Closing
 
-All participants must sign a payment confirmation form upon compensation. An example of this form can be found [here.](resources.md)
+All participants must sign a payment confirmation form upon compensation. An example of this form can be found [here](resources.md).
 
 You must submit this form to our centralized payment form area on Slack upon compensation. To receive money for your study, please notify the lab manager one week in advance of estimated participant compensation. 
 

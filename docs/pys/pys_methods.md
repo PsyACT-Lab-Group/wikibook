@@ -7,7 +7,7 @@ We use various physiological and neuroimaging tools to better understand how bio
 ## The tools ##
 **Force dynamometer**: Used in physical effort tasks by measuring the participant’s forces, typically via grip strength. For example, this is used in our effort-reward decision-making tasks. We use [BIOPAC MP160 device](https://www.biopac.com/product-category/research/systems/mp160-systems/).
 
-**Eye-Tracking and pupillometry**: Measures people's gaze metrics while doing a task, including eye gaze position on the screen and changes in pupil dilation. We use [EyeLink 1000 Plus](https://www.sr-research.com/eyelink-1000-plus/).
+**Eye-Tracking and pupillometry**: Measures people's gaze metrics while doing a task, including eye gaze position on the screen and changes in pupil dilation. We use [EyeLink 1000 Plus](https://www.sr-research.com/eyelink-1000-plus/) and 
 
 **Indirect calorimetry**: Measures [metabolic state](https://en.wikipedia.org/wiki/Indirect_calorimetry). We use [Calibre Biometrics](https://calibrebio.com/?srsltid=AfmBOoqPY9lOVoFoNKmpRhEHIyxqt6lnC0mcqJ3mYxcm8X-WPyuSj3bg).
 
