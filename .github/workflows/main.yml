@@ -52,7 +52,7 @@ jobs:
         path: _build/.jupyter_cache
         key: jupyter-book-cache-${{ hashFiles('requirements.txt') }}
     # A test
-    - name: Debug: show config  search for docs used as a file
+    - name: Debug show config  search for docs used as a file
       run: echo "== tree (top) =="
           ls -la
           echo "== docs dir =="
