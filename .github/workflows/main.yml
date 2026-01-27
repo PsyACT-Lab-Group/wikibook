@@ -61,7 +61,7 @@ jobs:
           echo "== find key config files =="
           find . -maxdepth 3 -type f \( -name "_toc.yml" -o -name "myst.yml" -o -name "mystmd.yml" -o -name "_config.yml" \) -print
           echo "== grep for patterns that treat docs as a file/root =="
-          grep -RIn --exclude-dir=.git -E '(^|[[:space:]])(root|file|article|toc)[[:space:]]*:[[:space:]]*docs([[:space:]]*$|/)' .
+          grep -RIn --exclude-dir=.git -E '(^|[[:space:]])(root|file|article|toc)[[:space:]]*:[[:space:]]*docs([[:space:]]*$|/)' . ||true
     
     - name: Debug versions
       run: |
