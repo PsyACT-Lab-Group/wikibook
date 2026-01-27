@@ -1,6 +1,6 @@
 
 # People and Projects
-## Principal Investigator 
+### Principal Investigator 
 
 **Dr. Noham Wolpe, MD PhD MRCPsych**
 
@@ -8,7 +8,7 @@ Dr. Wolpe is a senior lecturer at Tel Aviv University and a psychiatrist and vis
 
 His research focuses on the interplay between cognition and action, particularly how motivational deficits affect goal-directed behavior in aging and clinical populations.
 
-## Post-Graduate Researchers
+### Post-Graduate Researchers
 
 **Dr. Daniel Harlev, MD**
 
@@ -18,7 +18,7 @@ Dr. Harlev is a senior psychiatrist in Rambam Mental Health Services. He earned 
 
 *Methods/Tools:* Effort-Reward Decision-Making, Questionnaires
 
-## MSc Candidates
+### MSc Candidates
 
 **Nitsan Schwarz**
 
@@ -28,17 +28,17 @@ Nitsan is an MSc student at the Sagol International Neuroscience programme.  She
 
 *Methods/Tools:* Effort-Reward Decision-Making, Ecological Momentary Assessments, ECG - HRV, SST, Option Generation, Questionnaires
 
-## Researchers and Project Students
+### Researchers and Project Students
 
-**Denise Jaeschke, Research Assistant?**
+**Denise Jaeschke, Research Associate**
 
-Denise is an MSc student at the Sagol International Neuroscience programme. Prior to her work in the lab, Denise completed her BSc in psychology at Ulm University, Germany. You can find her most recent poster on rumination [here].
+Denise has graduated from the Sagol International MSc Neuroscience programme and is now working as a research associate in the lab. Prior to her work in the lab, Denise completed her BSc in psychology at Ulm University, Germany. You can find her most recent pre-print publication on rumination [here](https://osf.io/preprints/psyarxiv/53qga_v1).
 
 *Projects*: 
 
-How ruminations in depressive symptoms - the negative repetitive thoughts about one's past experiences - influence cognitive performance and the experience of mental effort.
+- Rumination - the negative repetitive thoughts about one's past experiences - and its effects on cognitive performance and the experience of mental effort
+- Feature-based & NLP ML classification of ruminative thought patterns in written text
+- The effect of anticipation on perceived effort: a behavioural and pupillometry study
+- Neurocomputational mechanisms of Effort Learning
 
-Developing NLP pipelines to identify the effect of ruminative thought patterns on written text.
-
-*Methods/Tools:* N-Back Task, Rumination Induction, Questionnaires, NLP
-
+*Methods/Tools*: Computational modelling, Behavioral Experiments, Cognitive Tasks, Rumination Induction, NLP, Pupillometry, EEG.
