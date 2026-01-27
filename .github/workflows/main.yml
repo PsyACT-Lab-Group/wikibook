@@ -1,6 +1,16 @@
 name: Jupyter Book (via myst) GitHub Pages Deploy with docs as PWD
 
 on:
+  workflow_dispatch:
+    inputs:
+      ref:
+        description: "Git ref (branch or tag) to deploy"
+        required: false
+        default: "main"
+      clean:
+        description: "Clean build?"
+        required: false
+        default: "false"
   push:
     branches: [main]
     paths: ["docs/**"]
