@@ -12,7 +12,6 @@ parts:
     - file: projects_and_people
     - file: etiquette
     - file: resources
-    - file: intro
   - caption: Behavioral Methods
     chapters:
     - file: bev/bev_methods
