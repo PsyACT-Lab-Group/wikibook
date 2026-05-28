@@ -1,7 +1,7 @@
 # Home
-![Lab meeting 2025](../docs/assets/lab_image2.jpg)
+![Lab meeting 2025](assets/lab_image2.jpg)
 
-## Welcome to the Psychiatry in Action Lab!
+## Welcome to the PsyACT Lab!
 
 Whether you are a new graduate student, post-doc, or undergraduate project student, we are happy you are here.
 

@@ -27,7 +27,7 @@ Direct message will be used, as well as other channels. See more [here](communic
         
 ### Study Etiquette: 
 
-[Click here](etiquette.md) for a guide on setting up your study and using the experiment room. 
+[Click here](../lab_workflows/etiquette.md) for a guide on setting up your study and using the experiment room. 
 
 You are expected to know etiquette for setting up and using the experiment room prior to designing your experiment, or to running participants if you are a research assistant. This may include additional ethics forms and university approval, so please plan ahead time-wise.
 

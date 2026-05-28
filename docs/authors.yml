@@ -1,0 +1,38 @@
+#https://mystmd.org/guide/authorship
+version: 1
+project:
+  contributors:
+    - id: lab_member
+      name: Lab Member
+      email: lab.member@example.com
+      affiliations:
+        - psyact
+    - id: graduate_student
+      name: Graduate Student
+      affiliations:
+        - psyact
+        - sagol
+    - id: external_collaborator
+      name: External Collaborator
+      affiliations:
+        - external
+    - id: anna_ext
+      name: Anna Ludmir
+      affiliations:
+        - mir_ext
+        - sagol
+        - tau
+      email: annadenisenko13@gmail.com
+  affiliations:
+    - id: psyact
+      name: PsyACT Lab
+    - id: sagol
+      name: Sagol School of Neuroscience
+    - id: medicine
+      name: Gray Faculty of Medical and Health Sciences
+    - id: tau
+      name: Tel Aviv University
+    - id: external
+      name: External Institution
+    - id: mir_ext
+      name: Danan-Gotthold Lab

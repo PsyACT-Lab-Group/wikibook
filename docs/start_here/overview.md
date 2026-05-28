@@ -1,6 +1,6 @@
 
 # Lab Overview
-#### **<br>The Psychiatry in Action lab is part of the Sagol School of Neuroscience and Gray Faculty of Medical & Health Sciences.** ####
+#### **<br>The PsyACT Lab is part of the Sagol School of Neuroscience and Gray Faculty of Medical & Health Sciences.** ####
 
 Our lab is led by Dr Noham Wolpe, a clinical psychiatrist and researcher. Our research aims to improve understanding of how cognition, mental health, and action interact, both in healthy individuals and in clinical populations. We combine clinical psychiatry, behavioral neuroscience, and computational methods to study these interactions.
 

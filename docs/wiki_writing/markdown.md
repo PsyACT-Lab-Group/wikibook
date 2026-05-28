@@ -31,7 +31,7 @@ Here is a note
 
 It will be rendered in a special box when you build your book.
 
-Here is an inline directive to refer to a document: {doc}`markdown-notebooks`.
+Here is an inline link to refer to a document: [Markdown notebooks](markdown-notebooks.md).
 
 
 ## Citations
@@ -47,6 +47,30 @@ For example, if the references for your book are stored in `references.bib`,
 then the bibliography is inserted with:
 
 ```{bibliography}
+```
+
+## Page Authors
+
+Add page authors with YAML frontmatter at the very top of the page:
+
+```yaml
+---
+authors:
+  - author_id
+---
+```
+
+Author IDs and affiliations are defined in `authors.yml`. Add each person there once, then reuse their ID on any page they wrote or maintain.
+
+Example `authors.yml` entry:
+
+```yaml
+project:
+  contributors:
+    - id: author_id
+      name: First Last
+      affiliations:
+        - psyact
 ```
 
 ## Learn more

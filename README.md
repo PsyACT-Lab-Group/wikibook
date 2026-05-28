@@ -1,4 +1,4 @@
-# Psychiatry in Action's wiki
+# PsyACT Wiki
 
 Welcome to our new wiki page repo. Here you will be able to add your work to the website using jupyter notebooks and markdown files.
 

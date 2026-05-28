@@ -1,7 +1,7 @@
 
 # Communication
 
-Effective communication is essential to collaborative science and a supportive lab culture. In the PsyAct Lab, most, if not all, communication happens on  [Slack][1], our central platform for announcements, coordination, and interaction.
+Effective communication is essential to collaborative science and a supportive lab culture. In the PsyACT Lab, most, if not all, communication happens on  [Slack][1], our central platform for announcements, coordination, and interaction.
 
 
   [1]: https://slack.com/signin
@@ -42,4 +42,4 @@ Our lab members can also be found in the lab office space, School of Medicine 92
 
 With one experiment for running participants, communication is vital to prevent double-booking or interrupting existing studies. To this point, we have an **experiment room calendar** where you are expected to reserve the hours you need for running participants.
 
-**Please only reserve spaces confirmed by your participants** to free up the space for other lab members. More information on running participants can be found [here.](etiquette.md)
+**Please only reserve spaces confirmed by your participants** to free up the space for other lab members. More information on running participants can be found [here.](../lab_workflows/etiquette.md)

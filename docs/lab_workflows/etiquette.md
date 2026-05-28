@@ -9,24 +9,23 @@ Prior to running participants, you are expected to confirm the following steps w
 ## Prior to Running Study
 1. **Design a project proposal.** Your proposal must be approved by your supervisor and should include:
 
-a. Estimated number of participants (n), justified using G*Power [here](resources.md)
+- Estimated number of participants (n), justified using G*Power [here](../start_here/resources.md)
 
-b. List of inclusion criteria: [See examples](resources.md)
+- List of inclusion criteria: [See examples](../start_here/resources.md)
 
-c. Amount of reimbursement per participant / Project budget
+- Amount of reimbursement per participant / Project budget
 
-d. Brief literature review and rationale
+- Brief literature review and rationale
 
-e. Description of tasks, methods, tools, and questionnaires. You can use our [Proposal Template](resources.md) to stay organized.
+- Description of tasks, methods, tools, and questionnaires. You can use our [Proposal Template](../start_here/resources.md) to stay organized.
 
 
 
 2. **Ethics Approval and Consent Forms** 
 You must have ethics approval before collecting any data. Ask your supervisor if your project can be added to an existing ethics protocol.
-You’ll also need an IRB-approved consent form. Examples of ethics and consent forms are available [here](resources.md)
+You’ll also need an IRB-approved consent form. Examples of ethics and consent forms are available [here](../start_here/resources.md)
 
-
-3. **Preregistration** Prior to recruiting participants, you must submit your project to a preregistration site. We use [AsPredicted][2]. This submission must be approved by your supervisor. You can find an example of a preregistration submission [here.](resources.md)
+3. **Preregistration** Prior to recruiting participants, you must submit your project to a preregistration site. We use [AsPredicted][2]. This submission must be approved by your supervisor. You can find an example of a preregistration submission [here.](../start_here/resources.md)
 
 4. You must **pilot your study** prior to recruiting participants. Piloting means running your study on 4-5 participants, and checking that the data saves properly to avoid any detrimental mistakes during future participant running.
 
@@ -67,7 +66,7 @@ The experiment room is a shared space. As such, we expect the room to remain cle
 
 ## Participant Closing
 
-All participants must sign a payment confirmation form upon compensation. An example of this form can be found [here](resources.md).
+All participants must sign a payment confirmation form upon compensation. An example of this form can be found [here](../start_here/resources.md).
 
 You must submit this form to our centralized payment form area on Slack upon compensation. To receive money for your study, please notify the lab manager one week in advance of estimated participant compensation. 
 
@@ -91,7 +90,6 @@ Once data collection is complete:
 For MSc and PhD Students, your thesis is the central part of your degree. We recommend starting your thesis writing early. For MSc students, the thesis must be no longer than 100 pages.
 
 We recommend writing your results section prior to any other section of your thesis.
-
 
   [1]: https://www.psychologie.hhu.de/arbeitsgruppen/allgemeine-psychologie-und-arbeitspsychologie/gpower
   [2]: https://aspredicted.org/index.php
