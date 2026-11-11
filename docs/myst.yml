@@ -23,6 +23,8 @@ project:
       children:
         - file: lab_workflows/etiquette.md
           title: Study and Project Etiquette
+        - file: lab_workflows/forms.md
+          title: Forms
     - title: Theory
       children:
         - file: theory/index.md
@@ -62,6 +64,7 @@ project:
 site:
   template: book-theme
   options:
+    style: assets/jatos-embeds.css
     favicon: favicon.ico
     logo: logo.png
     logo_dark: logo.png

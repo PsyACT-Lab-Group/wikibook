@@ -1,0 +1,13 @@
+/* Give the document viewer and form usable heights on desktop and mobile. */
+div:has(> iframe[title="JATOS onboarding guide"]),
+div:has(> iframe[title="JATOS account request form"]) {
+  padding-bottom: 0 !important;
+}
+
+div:has(> iframe[title="JATOS onboarding guide"]) {
+  height: 780px;
+}
+
+div:has(> iframe[title="JATOS account request form"]) {
+  height: 1100px;
+}
