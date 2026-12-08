@@ -60,6 +60,11 @@ project:
         - file: wiki_writing/markdown.md
         - file: wiki_writing/markdown-notebooks.md
         - file: wiki_writing/notebooks.ipynb
+    - title: Claude Code Practice
+      children:
+        - file: wiki_writing/claude_practice.md
+          title: About This Section
+        - pattern: claude_practice/*.md
     
 site:
   template: book-theme
