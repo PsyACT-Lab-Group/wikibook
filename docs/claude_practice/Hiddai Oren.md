@@ -1,27 +1,24 @@
 ---
-title: Example Student
+title: Hiddai Oren Card
 authors:
-  - name: Example Student
+  - name: Hiddai Oren
 ---
 
-# Example Student
+# Hiddai Oren
 
 ## Who I am
 
-MSc student in the PsyACT lab. *(One or two sentences about you.)*
+I am a MSc student in the lab. I completed my dual bachelor in computer science and chemistry from BGU, and work on computational molecular biology in Prof. David Lukatsky lab. 
 
 ## My project in two sentences
 
-*(What you study and how, in plain language.)*
+I am interested in modelling delusions in learning models.
 
 ## One thing I'll use Claude Code for
 
-*(For example: turning my analysis notebook into a clean, tested script.)*
-
+Sorting my results folders! always a mess there
 ## One check I'll always do
 
-*(For example: recover a planted effect from simulated data before touching real data.)*
+Always add tests to the important parts of my code 
 
----
-
-Signed, Example Student
+Signed, Hiddai
